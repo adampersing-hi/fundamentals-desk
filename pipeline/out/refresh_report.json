@@ -1,7 +1,13 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "needsLook": [],
  "info": [
+  [
+   "Kept after leaving the SEC's ticker list (taken private or delisted): figures stop at its last filing",
+   [
+    "AES"
+   ]
+  ],
   [
    "S&P 500 companies waiting for their first 10-K (listed on the Companies tab)",
    [
@@ -26,7 +32,7 @@
   [
    "Summary",
    [
-    "612 companies; 0 moved to a newer period; 0 red-flag results changed; 0 new to the tool"
+    "612 companies; 1 moved to a newer period; 6 red-flag results changed; 0 new to the tool"
    ]
   ]
  ]

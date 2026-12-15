@@ -1,13 +1,17 @@
-# Refresh report 2026-12-14
+# Refresh report 2026-12-15
 
 **Nothing needs a look.**
-**Publishing:** Published to /home/claude/gh/fundamentals-desk/site on 2026-12-14 20:54.
+**Publishing:** Published to /home/runner/work/fundamentals-desk/fundamentals-desk/site on 2026-12-15 09:48.
 
 
 ## Needs a look
 
 None.
 ## For information
+
+**Kept after leaving the SEC's ticker list (taken private or delisted): figures stop at its last filing**
+
+- AES
 
 **S&P 500 companies waiting for their first 10-K (listed on the Companies tab)**
 
@@ -26,4 +30,4 @@ None.
 
 **Summary**
 
-- 612 companies; 0 moved to a newer period; 0 red-flag results changed; 0 new to the tool
+- 612 companies; 1 moved to a newer period; 6 red-flag results changed; 0 new to the tool
