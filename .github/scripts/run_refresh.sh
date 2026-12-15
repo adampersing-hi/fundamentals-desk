@@ -18,6 +18,7 @@ cd "$ROOT/pipeline"
 rm -rf out_prev && cp -r out out_prev
 # scratch copy of the page for the checks; refresh.sh fills its data/ and tools/
 rm -rf "$ROOT/build" && mkdir -p "$ROOT/build" && cp "$ROOT/site/index.html" "$ROOT/build/"
+[ -f "$ROOT/site/CNAME" ] && cp "$ROOT/site/CNAME" "$ROOT/build/"  # keep the custom domain record with the site
 
 export TOOLKIT_DIR="$ROOT/build" LIVE_DIR="$ROOT/site"
 export RECHECK_HINT="re-check it: on GitHub, Actions -> Monthly refresh -> Run workflow -> mode recheck (by hand: bash .github/scripts/run_refresh.sh recheck)"
