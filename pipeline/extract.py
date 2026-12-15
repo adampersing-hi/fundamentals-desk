@@ -155,7 +155,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sp"
 from gics import industries as _gics_industries, group as _gics_group
 GICS = _gics_industries()  # ticker -> (GICS sector, GICS industry), for the industry sections and checks
 # companies that moved to a new SEC registrant (e.g. a holding-company reorganization): also read the old filer's history
-PREDECESSORS = {"XOM": ["0000034088"], "BLK": ["0001364742"]}
+# (list kept in sp/predecessors.json, which fetch.py also reads so the old registrations get downloaded)
+PREDECESSORS = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sp", "predecessors.json"))).items() if not k.startswith("_")}
 
 
 def days(a, b):

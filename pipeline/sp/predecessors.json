@@ -1,0 +1,5 @@
+{
+  "_note": "Companies that moved to a new SEC registration (e.g. a holding-company reorganization): the old registration's history is also downloaded (fetch.py) and merged in (extract.py). Ticker -> list of old CIKs.",
+  "XOM": ["0000034088"],
+  "BLK": ["0001364742"]
+}
