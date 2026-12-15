@@ -9,13 +9,13 @@ import json, os, re, html, subprocess, sys, datetime as dt
 # the SEC asks automated tools to name themselves and give a contact address; set SEC_USER_AGENT to "Name contact@domain"
 UA = __import__("os").environ.get("SEC_USER_AGENT") or "StatementToolkit personal research admin@statementtoolkit.example"
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-os.makedirs("sp/dl", exist_ok=True); os.makedirs("out", exist_ok=True)
+os.makedirs("sp/dl", exist_ok=True); os.makedirs("out", exist_ok=True); os.makedirs("raw", exist_ok=True)  # raw/ is empty on a new machine
 ch = {"date": dt.date.today().isoformat(), "added": [], "renamed": [], "registrationChanged": [], "notFound": [], "problems": []}
 
 def get(url, out, ua_flag="-H"):
     hdr = ["-H", f"User-Agent: {UA}"] if ua_flag == "-H" else ["-A", UA]
     r = subprocess.run(["curl", "-sS", "-m", "90", *hdr, "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
-    return r.stdout == "200"
+    return r.stdout == "200" and os.path.exists(out) and os.path.getsize(out) > 0
 
 # SEC ticker list
 if get("https://www.sec.gov/files/company_tickers.json", "raw/tickers_dl.json") and len(json.load(open("raw/tickers_dl.json"))) > 5000:

@@ -8,8 +8,9 @@ bad = []
 def get(url, out):
     r = subprocess.run(["curl", "-sS", "-m", "90", "-H", f"User-Agent: {UA}", "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
     time.sleep(0.15)
-    if r.stdout != "200": bad.append((url, r.stdout))
-    return r.stdout == "200"
+    ok = r.stdout == "200" and os.path.exists(out) and os.path.getsize(out) > 0
+    if not ok: bad.append((url, r.stdout))
+    return ok
 
 os.makedirs("raw/subfiles", exist_ok=True)
 # raw/tickers.json (the SEC ticker list) is downloaded by sp/update_tickers.py, the first refresh step
