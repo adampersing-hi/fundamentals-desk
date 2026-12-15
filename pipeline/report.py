@@ -20,8 +20,15 @@ def sec(lst, title, lines):
 
 # 1. lists and downloads
 sec(look, "Download or list problems", ch.get("problems", []) + [f"{u}: {c}" for u, c in bad])
-sec(look, "Tickers the SEC no longer lists (couldn't follow to a new ticker): check whether the company was acquired or delisted, then remove it from tickers.txt or fix the ticker", ch.get("notFound", []))
-sec(look, "Ticker now belongs to a different SEC registration: the company may have re-registered under a new holding company. Its older years may be missing until it's linked in PREDECESSORS in extract.py",
+# a company kept on purpose after it left the SEC's ticker list is on qa/checked.txt as "TICKER | not-listed | reason"
+import sys as _sys; _sys.path.insert(0, "qa")
+from checked import is_checked as _is_checked
+_nf = ch.get("notFound", [])
+sec(look, "Tickers the SEC no longer lists (couldn't follow to a new ticker): check whether the company was acquired or delisted, then remove it from tickers.txt or fix the ticker; to keep its last figures, add \"TICKER | not-listed | reason\" to qa/checked.txt",
+    [t for t in _nf if not _is_checked(f"{t} not-listed")])
+sec(info, "Kept after leaving the SEC's ticker list (taken private or delisted): figures stop at its last filing",
+    [t for t in _nf if _is_checked(f"{t} not-listed")])
+sec(look, "Ticker now belongs to a different SEC registration: the company may have re-registered under a new holding company. Its older years may be missing until the old registration is added to sp/predecessors.json",
     [f"{r['ticker']}: CIK {r['oldCik']} → {r['newCik']}" for r in ch.get("registrationChanged", [])])
 log = open("ext_last.log").read().splitlines() if os.path.exists("ext_last.log") else []
 sec(look, "Extraction errors", [l for l in log if " ok " not in l and "skipped:" not in l and l.strip()])

@@ -227,3 +227,9 @@ HST | 10-K capex | REIT capital spending definitions vary; REIT measures don't u
 BOKF | 10-K capex | The statement reader doesn't recognise BOK Financial's wording for capital spending; the tool matches the filed tag
 MUR | 10-K epsDiluted | The statement reader can't parse Murphy Oil's EPS line; the tool matches the filed EPS tag
 ROIV | 10-K epsDiluted | The statement reader can't parse Roivant's EPS line; the tool matches the filed EPS tag (-$0.54) (reviewed Dec 14, 2026)
+
+# Companies kept after leaving the SEC's ticker list (figures stop at their last filing)
+AES | not-listed | Taken private by a GIP (BlackRock) and EQT-led consortium in Dec 2026 and delisted; Gabby chose to keep its last figures (Dec 15, 2026)
+
+# 10-K check: reader wording (reviewed Dec 15, 2026)
+EFX | 10-K epsDiluted | The statement reader picked Equifax's diluted share-count line; the tool's $5.32 is the filed diluted EPS
