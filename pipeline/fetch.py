@@ -15,9 +15,12 @@ def get(url, out):
 os.makedirs("raw/subfiles", exist_ok=True)
 # raw/tickers.json (the SEC ticker list) is downloaded by sp/update_tickers.py, the first refresh step
 m = {r["ticker"]: str(r["cik_str"]).zfill(10) for r in json.load(open("raw/tickers.json")).values()}
+# a ticker the SEC no longer lists (acquired, delisted) keeps its last known company ID from sp/ciks.json, so the run
+# carries on and the report asks a person whether to keep the company
+_known = json.load(open("sp/ciks.json")) if os.path.exists("sp/ciks.json") else {}
 cutoff = (dt.date.today() - dt.timedelta(days=3 * 365 + 30)).isoformat()
 for t in sys.argv[1:]:
-    c = m.get(t) or m.get(t.replace(".", "-"))  # the SEC writes class shares with a dash (BRK-B)
+    c = m.get(t) or m.get(t.replace(".", "-")) or _known.get(t)  # the SEC writes class shares with a dash (BRK-B)
     if not c: bad.append((t, "ticker not in SEC list")); continue
     get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{c}.json", f"raw/CIK{c}.json")
     if get(f"https://data.sec.gov/submissions/CIK{c}.json", f"raw/sub{c}.json"):

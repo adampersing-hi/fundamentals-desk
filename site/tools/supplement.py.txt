@@ -90,8 +90,12 @@ def parse(path, form, filed, accn):
 def run(tickers):
     m = {r["ticker"]: str(r["cik_str"]).zfill(10) for r in json.load(open("raw/tickers.json")).values()}
     report = []
+    # a ticker the SEC no longer lists (acquired, delisted) keeps its last known company ID from sp/ciks.json, so the run
+    # carries on and the report asks a person whether to keep the company
+    _known = json.load(open("sp/ciks.json")) if os.path.exists("sp/ciks.json") else {}
     for t in tickers:
-        cik = m.get(t) or m[t.replace(".", "-")]  # SEC writes class shares with a dash (BRK-B)
+        cik = m.get(t) or m.get(t.replace(".", "-")) or _known.get(t)  # SEC writes class shares with a dash (BRK-B)
+        if not cik or not os.path.exists(f"raw/CIK{cik}.json"): report.append((t, "no SEC data")); continue
         cf = json.load(open(f"raw/CIK{cik}.json"))["facts"]
         # every 10-K / 10-KT / 10-Q of the last 6 years whose filing number isn't in the SEC's combined feed
         # (the feed can skip a filing in the middle, not just the newest ones)

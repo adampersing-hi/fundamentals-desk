@@ -31,7 +31,9 @@ if ! bash refresh.sh 2>&1 | tee refresh.log; then
   mkdir -p out
   { echo "# Refresh report $(date +%F)"; echo; echo "**The refresh stopped with an error, so nothing was published.**"
     echo "**Publishing:** HELD: the live site still shows the last good version."; echo; echo "## End of the log"; echo
-    echo '```'; tail -40 refresh.log; echo '```'; } > out/refresh_report.md
+    echo '```'; tail -40 refresh.log; echo '```'
+    for f in supp_last.log ext_last.log; do [ -s "$f" ] && { echo; echo "## End of $f"; echo; echo '```'; tail -25 "$f"; echo '```'; }; done
+  } > out/refresh_report.md
 fi
 
 # keep a copy of every run's report

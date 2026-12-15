@@ -1311,13 +1311,18 @@ def build(ticker, cik, sub):
 
 if __name__ == "__main__":
     tick = json.load(open("raw/tickers.json"))
+    # a ticker the SEC no longer lists (acquired, delisted) keeps its last known company ID from sp/ciks.json, so the run
+    # carries on and the report asks a person whether to keep the company
+    _known = json.load(open("sp/ciks.json")) if os.path.exists("sp/ciks.json") else {}
     tmap = {r["ticker"]: str(r["cik_str"]).zfill(10) for r in tick.values()}
     os.makedirs("out", exist_ok=True)
     idx = json.load(open("out/index.json")) if os.path.exists("out/index.json") else []
     # S&P 500 companies left out for now (no 10-K yet), listed on the Companies tab; kept across partial runs
     pending = {k: v for k, v in (json.load(open("out/pending.json")) if os.path.exists("out/pending.json") else {}).items() if k not in [x.upper() for x in sys.argv[1:]]}
     for t in sys.argv[1:]:
-        cik = tmap.get(t.upper()) or tmap[t.upper().replace(".", "-")]  # SEC writes class shares with a dash (BRK-B)
+        cik = tmap.get(t.upper()) or tmap.get(t.upper().replace(".", "-")) or _known.get(t.upper())  # SEC writes class shares with a dash (BRK-B)
+        if not cik or not os.path.exists(f"raw/sub{cik}.json"):
+            print(t, "no SEC data downloaded; keeping its previous figures"); continue
         sub = json.load(open(f"raw/sub{cik}.json"))
         try:
             data = build(t.upper(), cik, sub)
