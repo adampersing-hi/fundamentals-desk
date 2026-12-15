@@ -1,0 +1,5510 @@
+[
+ {
+  "ticker": "A",
+  "name": "AGILENT TECHNOLOGIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Jul 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AAPL",
+  "name": "Apple Inc.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "ABBV",
+  "name": "AbbVie Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "ABNB",
+  "name": "Airbnb, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "ABT",
+  "name": "ABBOTT LABORATORIES",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ACGL",
+  "name": "ARCH CAPITAL GROUP LTD.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ACN",
+  "name": "Accenture plc",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ADBE",
+  "name": "ADOBE INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "ADI",
+  "name": "ANALOG DEVICES INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "ADM",
+  "name": "Archer-Daniels-Midland Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ADP",
+  "name": "AUTOMATIC DATA PROCESSING INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ADSK",
+  "name": "Autodesk, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "AEE",
+  "name": "AMEREN CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "AEP",
+  "name": "AMERICAN ELECTRIC POWER CO INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "AES",
+  "name": "AES CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "AFL",
+  "name": "AFLAC INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "life",
+  "cet1": false
+ },
+ {
+  "ticker": "AFRM",
+  "name": "Affirm Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AIG",
+  "name": "AMERICAN INTERNATIONAL GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AIZ",
+  "name": "ASSURANT, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AJG",
+  "name": "Arthur J. Gallagher & Co.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "inbroker",
+  "cet1": false
+ },
+ {
+  "ticker": "AKAM",
+  "name": "AKAMAI TECHNOLOGIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "ALB",
+  "name": "ALBEMARLE CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ALGN",
+  "name": "ALIGN TECHNOLOGY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ALGT",
+  "name": "Allegiant Travel CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "ALHC",
+  "name": "Alignment Healthcare, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "ALK",
+  "name": "ALASKA AIR GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "ALKS",
+  "name": "Alkermes plc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "ALL",
+  "name": "ALLSTATE CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ALLE",
+  "name": "Allegion plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "ALLY",
+  "name": "Ally Financial Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "ALNY",
+  "name": "ALNYLAM PHARMACEUTICALS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "AMAT",
+  "name": "APPLIED MATERIALS INC /DE",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "AMCR",
+  "name": "Amcor plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AMD",
+  "name": "ADVANCED MICRO DEVICES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "AME",
+  "name": "AMETEK INC/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "AMGN",
+  "name": "AMGEN INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "AMKR",
+  "name": "AMKOR TECHNOLOGY, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "AMP",
+  "name": "AMERIPRISE FINANCIAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "AMT",
+  "name": "AMERICAN TOWER CORP /MA/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AMZN",
+  "name": "AMAZON COM INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "ANET",
+  "name": "Arista Networks, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "AON",
+  "name": "Aon plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "inbroker",
+  "cet1": false
+ },
+ {
+  "ticker": "AOS",
+  "name": "SMITH A O CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "APA",
+  "name": "APA Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "APD",
+  "name": "Air Products & Chemicals, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "APH",
+  "name": "AMPHENOL CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "APO",
+  "name": "Apollo Global Management, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "APP",
+  "name": "AppLovin Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "APPF",
+  "name": "APPFOLIO INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "APTV",
+  "name": "Aptiv PLC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AR",
+  "name": "ANTERO RESOURCES Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "ARCB",
+  "name": "ARCBEST CORP /TX/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "ARE",
+  "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ARES",
+  "name": "Ares Management Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "ATO",
+  "name": "ATMOS ENERGY CORP",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "AVAV",
+  "name": "AeroVironment Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "AVGO",
+  "name": "Broadcom Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "AVY",
+  "name": "Avery Dennison Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AWK",
+  "name": "American Water Works Company, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "AXON",
+  "name": "AXON ENTERPRISE, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "AXP",
+  "name": "AMERICAN EXPRESS CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "AZO",
+  "name": "AUTOZONE INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "BA",
+  "name": "BOEING CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "BAC",
+  "name": "BANK OF AMERICA CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BALL",
+  "name": "BALL Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BAX",
+  "name": "BAXTER INTERNATIONAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BBY",
+  "name": "BEST BUY CO INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "BDX",
+  "name": "BECTON DICKINSON & CO",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BE",
+  "name": "Bloom Energy Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "BEN",
+  "name": "FRANKLIN TEMPLETON INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "BF.B",
+  "name": "BROWN FORMAN CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BG",
+  "name": "Bunge Global SA",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BIIB",
+  "name": "BIOGEN INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "BILL",
+  "name": "BILL Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "BKNG",
+  "name": "Booking Holdings Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "BKR",
+  "name": "Baker Hughes Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BLDR",
+  "name": "Builders FirstSource, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "BLK",
+  "name": "BlackRock, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "BMRN",
+  "name": "BIOMARIN PHARMACEUTICAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "BMY",
+  "name": "BRISTOL MYERS SQUIBB CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "BNY",
+  "name": "Bank of New York Mellon Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": "assetmgr",
+  "cet1": true
+ },
+ {
+  "ticker": "BOKF",
+  "name": "BOK FINANCIAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "BR",
+  "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BRK.B",
+  "name": "BERKSHIRE HATHAWAY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BRO",
+  "name": "BROWN & BROWN, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "inbroker",
+  "cet1": false
+ },
+ {
+  "ticker": "BSX",
+  "name": "BOSTON SCIENTIFIC CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "BWXT",
+  "name": "BWX Technologies, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "BX",
+  "name": "Blackstone Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "BXP",
+  "name": "BXP, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "C",
+  "name": "CITIGROUP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CAH",
+  "name": "CARDINAL HEALTH INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CARR",
+  "name": "CARRIER GLOBAL Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "CASY",
+  "name": "CASEYS GENERAL STORES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "CAT",
+  "name": "CATERPILLAR INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "CB",
+  "name": "Chubb Ltd",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CBOE",
+  "name": "Cboe Global Markets, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CBRE",
+  "name": "CBRE GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CCI",
+  "name": "CROWN CASTLE INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CCL",
+  "name": "Carnival Corp Ltd.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "CDNS",
+  "name": "CADENCE DESIGN SYSTEMS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "CDW",
+  "name": "CDW Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "CE",
+  "name": "Celanese Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CEG",
+  "name": "Constellation Energy Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "CF",
+  "name": "CF Industries Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CFG",
+  "name": "CITIZENS FINANCIAL GROUP INC/RI",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "CFR",
+  "name": "CULLEN/FROST BANKERS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CHD",
+  "name": "CHURCH & DWIGHT CO INC /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CHRD",
+  "name": "Chord Energy Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "CHRW",
+  "name": "C. H. ROBINSON WORLDWIDE, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "CHTR",
+  "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "CI",
+  "name": "Cigna Group",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CIEN",
+  "name": "CIENA CORP",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "CINF",
+  "name": "CINCINNATI FINANCIAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CL",
+  "name": "COLGATE PALMOLIVE CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CLOV",
+  "name": "CLOVER HEALTH INVESTMENTS, CORP. /DE",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "CLX",
+  "name": "CLOROX CO /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CMCSA",
+  "name": "COMCAST CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "CME",
+  "name": "CME GROUP INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CMG",
+  "name": "CHIPOTLE MEXICAN GRILL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "restaurant",
+  "cet1": false
+ },
+ {
+  "ticker": "CMI",
+  "name": "CUMMINS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "CMS",
+  "name": "CMS ENERGY CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "CNC",
+  "name": "CENTENE CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "CNP",
+  "name": "CENTERPOINT ENERGY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "CNX",
+  "name": "CNX Resources Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "COF",
+  "name": "CAPITAL ONE FINANCIAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "COHR",
+  "name": "COHERENT CORP.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "COIN",
+  "name": "Coinbase Global, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "COLB",
+  "name": "COLUMBIA BANKING SYSTEM, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "COO",
+  "name": "COOPER COMPANIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "COP",
+  "name": "CONOCOPHILLIPS",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "COR",
+  "name": "Cencora, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "COST",
+  "name": "COSTCO WHOLESALE CORP /NEW",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "CPAY",
+  "name": "CORPAY, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CPRT",
+  "name": "COPART INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CPT",
+  "name": "CAMDEN PROPERTY TRUST",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CRGY",
+  "name": "Crescent Energy Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "CRH",
+  "name": "CRH PUBLIC LTD CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CRL",
+  "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CRM",
+  "name": "Salesforce, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "CRUS",
+  "name": "CIRRUS LOGIC, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "CRWD",
+  "name": "CrowdStrike Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "CRWV",
+  "name": "CoreWeave, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "CSCO",
+  "name": "CISCO SYSTEMS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "CSGP",
+  "name": "COSTAR GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CSX",
+  "name": "CSX CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "CTAS",
+  "name": "CINTAS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CTSH",
+  "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CTVA",
+  "name": "Corteva, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CUBE",
+  "name": "CubeSmart",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CVLT",
+  "name": "COMMVAULT SYSTEMS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "CVNA",
+  "name": "CARVANA CO.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "CVS",
+  "name": "CVS HEALTH Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "CVX",
+  "name": "CHEVRON CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "CW",
+  "name": "CURTISS WRIGHT CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "CZR",
+  "name": "Caesars Entertainment, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "D",
+  "name": "DOMINION ENERGY, INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "DAL",
+  "name": "DELTA AIR LINES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "DASH",
+  "name": "DoorDash, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DD",
+  "name": "DuPont de Nemours, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "DDOG",
+  "name": "Datadog, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "DE",
+  "name": "DEERE & CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "DECK",
+  "name": "DECKERS OUTDOOR CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DELL",
+  "name": "Dell Technologies Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "DG",
+  "name": "DOLLAR GENERAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "DGX",
+  "name": "QUEST DIAGNOSTICS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DHI",
+  "name": "HORTON D R INC /DE/",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "homebuild",
+  "cet1": false
+ },
+ {
+  "ticker": "DHR",
+  "name": "DANAHER CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DIS",
+  "name": "Walt Disney Co",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DLR",
+  "name": "DIGITAL REALTY TRUST, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DLTR",
+  "name": "DOLLAR TREE, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "DOC",
+  "name": "HEALTHPEAK PROPERTIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DOCU",
+  "name": "DOCUSIGN, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "DOV",
+  "name": "DOVER Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "DOW",
+  "name": "DOW INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DPZ",
+  "name": "DOMINOS PIZZA INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "restaurant",
+  "cet1": false
+ },
+ {
+  "ticker": "DRI",
+  "name": "DARDEN RESTAURANTS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "z2",
+  "ind": "restaurant",
+  "cet1": false
+ },
+ {
+  "ticker": "DT",
+  "name": "Dynatrace, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "DTE",
+  "name": "DTE ENERGY CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "DUK",
+  "name": "Duke Energy CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "DVA",
+  "name": "DAVITA INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "DVN",
+  "name": "DEVON ENERGY CORP/DE",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "DXCM",
+  "name": "DEXCOM INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EBAY",
+  "name": "EBAY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "ECHO",
+  "name": "EchoStar CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "ECL",
+  "name": "ECOLAB INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ED",
+  "name": "CONSOLIDATED EDISON INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "EFX",
+  "name": "EQUIFAX INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EG",
+  "name": "EVEREST GROUP, LTD.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EGP",
+  "name": "EASTGROUP PROPERTIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EIX",
+  "name": "EDISON INTERNATIONAL",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "EL",
+  "name": "ESTEE LAUDER COMPANIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ELAN",
+  "name": "Elanco Animal Health Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "ELV",
+  "name": "Elevance Health, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "EME",
+  "name": "EMCOR Group, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EMN",
+  "name": "EASTMAN CHEMICAL CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EMR",
+  "name": "EMERSON ELECTRIC CO",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "ENTG",
+  "name": "ENTEGRIS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "EOG",
+  "name": "EOG RESOURCES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "EQIX",
+  "name": "EQUINIX INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EQT",
+  "name": "EQT Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "ERIE",
+  "name": "ERIE INDEMNITY CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "inbroker",
+  "cet1": false
+ },
+ {
+  "ticker": "ES",
+  "name": "EVERSOURCE ENERGY",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "ESS",
+  "name": "ESSEX PROPERTY TRUST, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ESTC",
+  "name": "Elastic N.V.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "ETN",
+  "name": "Eaton Corp plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "ETR",
+  "name": "ENTERGY CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "EVRG",
+  "name": "Evergy, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "EW",
+  "name": "Edwards Lifesciences Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EWBC",
+  "name": "EAST WEST BANCORP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "EXC",
+  "name": "EXELON CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "EXE",
+  "name": "EXPAND ENERGY Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "EXEL",
+  "name": "EXELIXIS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "EXPD",
+  "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "EXPE",
+  "name": "Expedia Group, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "EXR",
+  "name": "Extra Space Storage Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "F",
+  "name": "FORD MOTOR CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FANG",
+  "name": "Diamondback Energy, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "FAST",
+  "name": "FASTENAL CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FCX",
+  "name": "FREEPORT-MCMORAN INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FDS",
+  "name": "FACTSET RESEARCH SYSTEMS INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FDX",
+  "name": "FEDEX CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "FDXF",
+  "name": "FedEx Freight Holding Company, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "FE",
+  "name": "FIRSTENERGY CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "FERG",
+  "name": "Ferguson Enterprises Inc. /DE/",
+  "fetched": "2026-12-12",
+  "latest": "FY2025",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FFIV",
+  "name": "F5, INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "FHN",
+  "name": "FIRST HORIZON CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FICO",
+  "name": "FAIR ISAAC CORP",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "FIS",
+  "name": "Fidelity National Information Services, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FISV",
+  "name": "FISERV INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FITB",
+  "name": "FIFTH THIRD BANCORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FIX",
+  "name": "COMFORT SYSTEMS USA INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FLEX",
+  "name": "FLEX LTD.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "FOXA",
+  "name": "Fox Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FRT",
+  "name": "FEDERAL REALTY INVESTMENT TRUST",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "FSLR",
+  "name": "FIRST SOLAR, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "FTNT",
+  "name": "Fortinet, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "FTV",
+  "name": "Fortive Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "GD",
+  "name": "GENERAL DYNAMICS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "GDDY",
+  "name": "GoDaddy Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "GE",
+  "name": "GENERAL ELECTRIC CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "GEHC",
+  "name": "GE HealthCare Technologies Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GEN",
+  "name": "Gen Digital Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "GEV",
+  "name": "GE Vernova Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "GILD",
+  "name": "GILEAD SCIENCES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "GIS",
+  "name": "GENERAL MILLS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GL",
+  "name": "GLOBE LIFE INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "life",
+  "cet1": false
+ },
+ {
+  "ticker": "GLW",
+  "name": "CORNING INC /NY",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "GM",
+  "name": "General Motors Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GNRC",
+  "name": "GENERAC HOLDINGS INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "GOOGL",
+  "name": "Alphabet Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "GPC",
+  "name": "GENUINE PARTS CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GPN",
+  "name": "GLOBAL PAYMENTS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GRMN",
+  "name": "GARMIN LTD",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GS",
+  "name": "GOLDMAN SACHS GROUP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "GTLB",
+  "name": "Gitlab Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "GWW",
+  "name": "W.W. GRAINGER, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "GXO",
+  "name": "GXO Logistics, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "HAL",
+  "name": "HALLIBURTON CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HAS",
+  "name": "HASBRO, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HBAN",
+  "name": "HUNTINGTON BANCSHARES INC /MD/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "HCA",
+  "name": "HCA Healthcare, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HD",
+  "name": "HOME DEPOT, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Nov 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "HIG",
+  "name": "HARTFORD INSURANCE GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HII",
+  "name": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "HLT",
+  "name": "Hilton Worldwide Holdings Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "HON",
+  "name": "HONEYWELL INTERNATIONAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "HOOD",
+  "name": "Robinhood Markets, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HPE",
+  "name": "Hewlett Packard Enterprise Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Jul 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "HPQ",
+  "name": "HP INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "HRL",
+  "name": "HORMEL FOODS CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HSIC",
+  "name": "HENRY SCHEIN INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HST",
+  "name": "HOST HOTELS & RESORTS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HSY",
+  "name": "HERSHEY CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "HUBB",
+  "name": "HUBBELL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "HUBS",
+  "name": "HUBSPOT INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "HUM",
+  "name": "HUMANA INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "HWM",
+  "name": "Howmet Aerospace Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "HXL",
+  "name": "HEXCEL CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "IBKR",
+  "name": "Interactive Brokers Group, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IBM",
+  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ICE",
+  "name": "Intercontinental Exchange, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IDA",
+  "name": "IDACORP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "IDXX",
+  "name": "IDEXX LABORATORIES INC /DE",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IEX",
+  "name": "IDEX CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "IFF",
+  "name": "INTERNATIONAL FLAVORS & FRAGRANCES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ILMN",
+  "name": "ILLUMINA, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "INCY",
+  "name": "INCYTE CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "INTC",
+  "name": "INTEL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "INTU",
+  "name": "INTUIT INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "INVH",
+  "name": "Invitation Homes Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IOT",
+  "name": "Samsara Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "IP",
+  "name": "INTERNATIONAL PAPER CO /NEW/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IQV",
+  "name": "IQVIA HOLDINGS INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IR",
+  "name": "Ingersoll Rand Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "IRM",
+  "name": "IRON MOUNTAIN INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ISRG",
+  "name": "INTUITIVE SURGICAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "IT",
+  "name": "GARTNER INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ITW",
+  "name": "ILLINOIS TOOL WORKS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "IVZ",
+  "name": "Invesco Ltd.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "J",
+  "name": "JACOBS SOLUTIONS INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "JAZZ",
+  "name": "Jazz Pharmaceuticals plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "JBHT",
+  "name": "HUNT J B TRANSPORT SERVICES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "JBL",
+  "name": "JABIL INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "JBLU",
+  "name": "JETBLUE AIRWAYS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "JCI",
+  "name": "Johnson Controls International plc",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "JKHY",
+  "name": "JACK HENRY & ASSOCIATES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "JNJ",
+  "name": "JOHNSON & JOHNSON",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "JPM",
+  "name": "JPMORGAN CHASE & CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KDP",
+  "name": "Keurig Dr Pepper Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KEY",
+  "name": "KEYCORP /NEW/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KEYS",
+  "name": "Keysight Technologies, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Jul 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "KHC",
+  "name": "Kraft Heinz Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KIM",
+  "name": "KIMCO REALTY CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KKR",
+  "name": "KKR & Co. Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "KLAC",
+  "name": "KLA CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "KMB",
+  "name": "KIMBERLY CLARK CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KMI",
+  "name": "KINDER MORGAN, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KNX",
+  "name": "Knight-Swift Transportation Holdings Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "KO",
+  "name": "COCA COLA CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "KR",
+  "name": "KROGER CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Nov 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "KTOS",
+  "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "L",
+  "name": "LOEWS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "LDOS",
+  "name": "Leidos Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "LEN",
+  "name": "LENNAR CORP /NEW/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "z2",
+  "ind": "homebuild",
+  "cet1": false
+ },
+ {
+  "ticker": "LH",
+  "name": "LABCORP HOLDINGS INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "LHX",
+  "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "LII",
+  "name": "LENNOX INTERNATIONAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "LIN",
+  "name": "LINDE PLC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "LITE",
+  "name": "Lumentum Holdings Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "LLY",
+  "name": "ELI LILLY & Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "LMT",
+  "name": "LOCKHEED MARTIN CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "LNT",
+  "name": "ALLIANT ENERGY CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "LOW",
+  "name": "LOWES COMPANIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "LRCX",
+  "name": "LAM RESEARCH CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "LSCC",
+  "name": "LATTICE SEMICONDUCTOR CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "LSTR",
+  "name": "LANDSTAR SYSTEM INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "LULU",
+  "name": "lululemon athletica inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Nov 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "LUMN",
+  "name": "Lumen Technologies, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "LUV",
+  "name": "SOUTHWEST AIRLINES CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "LVS",
+  "name": "LAS VEGAS SANDS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "LYB",
+  "name": "LyondellBasell Industries N.V.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "LYV",
+  "name": "Live Nation Entertainment, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MA",
+  "name": "Mastercard Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MAA",
+  "name": "MID AMERICA APARTMENT COMMUNITIES INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MANH",
+  "name": "MANHATTAN ASSOCIATES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "MAR",
+  "name": "MARRIOTT INTERNATIONAL INC /MD/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "MAS",
+  "name": "MASCO CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "MCD",
+  "name": "MCDONALDS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "restaurant",
+  "cet1": false
+ },
+ {
+  "ticker": "MCHP",
+  "name": "MICROCHIP TECHNOLOGY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "MCK",
+  "name": "MCKESSON CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MCO",
+  "name": "MOODYS CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MDB",
+  "name": "MongoDB, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "MDLZ",
+  "name": "Mondelez International, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MDT",
+  "name": "Medtronic plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MET",
+  "name": "METLIFE INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "life",
+  "cet1": false
+ },
+ {
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "MGM",
+  "name": "MGM Resorts International",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "MKC",
+  "name": "MCCORMICK & CO INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MKSI",
+  "name": "MKS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "MLM",
+  "name": "MARTIN MARIETTA MATERIALS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MMM",
+  "name": "3M CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "MNST",
+  "name": "Monster Beverage Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MO",
+  "name": "ALTRIA GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MOH",
+  "name": "MOLINA HEALTHCARE, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "MOS",
+  "name": "MOSAIC CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MPC",
+  "name": "Marathon Petroleum Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MPWR",
+  "name": "MONOLITHIC POWER SYSTEMS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "MRCY",
+  "name": "MERCURY SYSTEMS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "MRK",
+  "name": "Merck & Co., Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "MRNA",
+  "name": "Moderna, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "MRSH",
+  "name": "MARSH & MCLENNAN COMPANIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "inbroker",
+  "cet1": false
+ },
+ {
+  "ticker": "MRVL",
+  "name": "Marvell Technology, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "MS",
+  "name": "MORGAN STANLEY",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "MSCI",
+  "name": "MSCI Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MSFT",
+  "name": "MICROSOFT CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "MSI",
+  "name": "Motorola Solutions, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "MTB",
+  "name": "M&T BANK CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MTCH",
+  "name": "Match Group, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "MTD",
+  "name": "METTLER TOLEDO INTERNATIONAL INC/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "MTDR",
+  "name": "Matador Resources Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "MTSI",
+  "name": "MACOM Technology Solutions Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "MU",
+  "name": "MICRON TECHNOLOGY INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "MUR",
+  "name": "MURPHY OIL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "NBIX",
+  "name": "NEUROCRINE BIOSCIENCES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "NCLH",
+  "name": "Norwegian Cruise Line Holdings Ltd.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "NDAQ",
+  "name": "NASDAQ, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NDSN",
+  "name": "NORDSON CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Jul 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "NEE",
+  "name": "NEXTERA ENERGY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "NEM",
+  "name": "NEWMONT Corp /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NET",
+  "name": "Cloudflare, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "NFLX",
+  "name": "NETFLIX INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NI",
+  "name": "NISOURCE INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "NJR",
+  "name": "NEW JERSEY RESOURCES CORP",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "NKE",
+  "name": "NIKE, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NNN",
+  "name": "NNN REIT, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NOC",
+  "name": "NORTHROP GRUMMAN CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "NOG",
+  "name": "NORTHERN OIL & GAS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "NOW",
+  "name": "ServiceNow, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "NRG",
+  "name": "NRG ENERGY, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "NSC",
+  "name": "NORFOLK SOUTHERN CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "NTAP",
+  "name": "NetApp, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "NTRS",
+  "name": "NORTHERN TRUST CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "NUE",
+  "name": "NUCOR CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NVDA",
+  "name": "NVIDIA CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "NVR",
+  "name": "NVR INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "homebuild",
+  "cet1": false
+ },
+ {
+  "ticker": "NWSA",
+  "name": "NEWS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "NXPI",
+  "name": "NXP Semiconductors N.V.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "O",
+  "name": "REALTY INCOME CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ODFL",
+  "name": "OLD DOMINION FREIGHT LINE, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "OGE",
+  "name": "OGE ENERGY CORP.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "OKE",
+  "name": "ONEOK INC /NEW/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "OKTA",
+  "name": "Okta, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "OMC",
+  "name": "OMNICOM GROUP INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ON",
+  "name": "ON SEMICONDUCTOR CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "ONB",
+  "name": "OLD NATIONAL BANCORP /IN/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ONTO",
+  "name": "ONTO INNOVATION INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "ORCL",
+  "name": "ORACLE CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "ORLY",
+  "name": "O REILLY AUTOMOTIVE INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "OSCR",
+  "name": "Oscar Health, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "OTIS",
+  "name": "Otis Worldwide Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "OTTR",
+  "name": "Otter Tail Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "OVV",
+  "name": "Ovintiv Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "OXY",
+  "name": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "P",
+  "name": "Everpure, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Nov 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "PANW",
+  "name": "Palo Alto Networks Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "PATH",
+  "name": "UiPath, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "PAYX",
+  "name": "PAYCHEX INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PCAR",
+  "name": "PACCAR INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "PCG",
+  "name": "PG&E Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "PCOR",
+  "name": "PROCORE TECHNOLOGIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "PCVX",
+  "name": "Vaxcyte, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "PEG",
+  "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "PEP",
+  "name": "PEPSICO INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PFE",
+  "name": "PFIZER INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "PFG",
+  "name": "PRINCIPAL FINANCIAL GROUP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "life",
+  "cet1": false
+ },
+ {
+  "ticker": "PG",
+  "name": "PROCTER & GAMBLE Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PGR",
+  "name": "PROGRESSIVE CORP/OH/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PH",
+  "name": "Parker-Hannifin Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "PHM",
+  "name": "PULTEGROUP INC/MI/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "homebuild",
+  "cet1": false
+ },
+ {
+  "ticker": "PKG",
+  "name": "PACKAGING CORP OF AMERICA",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PLD",
+  "name": "Prologis, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PLTR",
+  "name": "Palantir Technologies Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "PM",
+  "name": "Philip Morris International Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PNC",
+  "name": "PNC FINANCIAL SERVICES GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PNR",
+  "name": "PENTAIR plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "PNW",
+  "name": "PINNACLE WEST CAPITAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "PODD",
+  "name": "INSULET CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "POR",
+  "name": "PORTLAND GENERAL ELECTRIC CO /OR/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "POWI",
+  "name": "POWER INTEGRATIONS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "PPG",
+  "name": "PPG INDUSTRIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PPL",
+  "name": "PPL Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "PR",
+  "name": "Permian Resources Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "PRU",
+  "name": "PRUDENTIAL FINANCIAL INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "life",
+  "cet1": false
+ },
+ {
+  "ticker": "PSA",
+  "name": "Public Storage",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PSX",
+  "name": "Phillips 66",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PTC",
+  "name": "PTC INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "PWR",
+  "name": "QUANTA SERVICES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "PYPL",
+  "name": "PayPal Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "Q",
+  "name": "Qnity Electronics, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "QCOM",
+  "name": "QUALCOMM INC/DE",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "QLYS",
+  "name": "QUALYS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "R",
+  "name": "RYDER SYSTEM INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "RCL",
+  "name": "ROYAL CARIBBEAN CRUISES LTD",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "RDDT",
+  "name": "Reddit, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "REG",
+  "name": "REGENCY CENTERS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "REGN",
+  "name": "REGENERON PHARMACEUTICALS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "REXR",
+  "name": "Rexford Industrial Realty, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RF",
+  "name": "REGIONS FINANCIAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RIVN",
+  "name": "Rivian Automotive, Inc. / DE",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RJF",
+  "name": "RAYMOND JAMES FINANCIAL INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RKLB",
+  "name": "Rocket Lab Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "RKT",
+  "name": "Rocket Companies, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RL",
+  "name": "RALPH LAUREN CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RMBS",
+  "name": "RAMBUS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "RMD",
+  "name": "RESMED INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ROIV",
+  "name": "Roivant Sciences Ltd.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "ROK",
+  "name": "ROCKWELL AUTOMATION, INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "ROL",
+  "name": "ROLLINS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ROP",
+  "name": "ROPER TECHNOLOGIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "ROST",
+  "name": "ROSS STORES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "RPM",
+  "name": "RPM INTERNATIONAL INC/DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RRC",
+  "name": "RANGE RESOURCES CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "RSG",
+  "name": "REPUBLIC SERVICES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "RTX",
+  "name": "RTX Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "RVTY",
+  "name": "REVVITY, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "S",
+  "name": "SentinelOne, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "SAIA",
+  "name": "SAIA INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "SBAC",
+  "name": "SBA COMMUNICATIONS CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SBUX",
+  "name": "STARBUCKS CORP",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "restaurant",
+  "cet1": false
+ },
+ {
+  "ticker": "SCHW",
+  "name": "SCHWAB CHARLES CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SHW",
+  "name": "SHERWIN WILLIAMS CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SJM",
+  "name": "J M SMUCKER Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SKYD",
+  "name": "Skydance Corp",
+  "fetched": "2026-12-12",
+  "latest": "FY2024",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SKYW",
+  "name": "SKYWEST INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "SLAB",
+  "name": "SILICON LABORATORIES INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "SLB",
+  "name": "SLB LIMITED/NV",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SM",
+  "name": "SM Energy Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "SMCI",
+  "name": "Super Micro Computer, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "SN",
+  "name": "SharkNinja, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SNA",
+  "name": "Snap-on Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "SNDK",
+  "name": "Sandisk Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "SNOW",
+  "name": "Snowflake Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "SNPS",
+  "name": "SYNOPSYS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Jul 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "SO",
+  "name": "SOUTHERN CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "SOLV",
+  "name": "Solventum Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SPG",
+  "name": "SIMON PROPERTY GROUP INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SPGI",
+  "name": "S&P Global Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SRE",
+  "name": "SEMPRA",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "SRPT",
+  "name": "Sarepta Therapeutics, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "SSB",
+  "name": "SouthState Bank Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "STE",
+  "name": "STERIS plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "STLD",
+  "name": "STEEL DYNAMICS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "STT",
+  "name": "STATE STREET CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "STX",
+  "name": "Seagate Technology Holdings plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "STZ",
+  "name": "CONSTELLATION BRANDS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Aug 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SW",
+  "name": "Smurfit Westrock plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SWK",
+  "name": "STANLEY BLACK & DECKER, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "SWKS",
+  "name": "SKYWORKS SOLUTIONS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "SWX",
+  "name": "Southwest Gas Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "SYF",
+  "name": "Synchrony Financial",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SYK",
+  "name": "STRYKER CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "SYNA",
+  "name": "SYNAPTICS Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "SYY",
+  "name": "SYSCO CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "T",
+  "name": "AT&T INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "TDG",
+  "name": "TransDigm Group INC",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "TDY",
+  "name": "TELEDYNE TECHNOLOGIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "TEAM",
+  "name": "Atlassian Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "TEL",
+  "name": "TE Connectivity plc",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "TER",
+  "name": "TERADYNE, INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "TFC",
+  "name": "TRUIST FINANCIAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TGT",
+  "name": "TARGET CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "TJX",
+  "name": "TJX COMPANIES INC /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "TKO",
+  "name": "TKO Group Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TMO",
+  "name": "THERMO FISHER SCIENTIFIC INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TMUS",
+  "name": "T-Mobile US, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "TOL",
+  "name": "Toll Brothers, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Jul 2026",
+  "type": "z2",
+  "ind": "homebuild",
+  "cet1": false
+ },
+ {
+  "ticker": "TPL",
+  "name": "Texas Pacific Land Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "TPR",
+  "name": "TAPESTRY, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TRGP",
+  "name": "Targa Resources Corp.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TRMB",
+  "name": "TRIMBLE INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "TROW",
+  "name": "PRICE T ROWE GROUP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "assetmgr",
+  "cet1": false
+ },
+ {
+  "ticker": "TRV",
+  "name": "TRAVELERS COMPANIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TSCO",
+  "name": "TRACTOR SUPPLY CO /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "TSLA",
+  "name": "Tesla, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TSN",
+  "name": "TYSON FOODS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TT",
+  "name": "Trane Technologies plc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "TTD",
+  "name": "Trade Desk, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "TTWO",
+  "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "TWLO",
+  "name": "TWILIO INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "TXN",
+  "name": "TEXAS INSTRUMENTS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "TXT",
+  "name": "TEXTRON INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "TYL",
+  "name": "TYLER TECHNOLOGIES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "UAL",
+  "name": "United Airlines Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "UBER",
+  "name": "Uber Technologies, Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "UDR",
+  "name": "UDR, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "UHS",
+  "name": "UNIVERSAL HEALTH SERVICES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ULCC",
+  "name": "Frontier Group Holdings, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "airline",
+  "cet1": false
+ },
+ {
+  "ticker": "ULTA",
+  "name": "Ulta Beauty, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "UNH",
+  "name": "UNITEDHEALTH GROUP INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hmo",
+  "cet1": false
+ },
+ {
+  "ticker": "UNP",
+  "name": "UNION PACIFIC CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "UPS",
+  "name": "UNITED PARCEL SERVICE INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "URI",
+  "name": "UNITED RENTALS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "USB",
+  "name": "US BANCORP \\DE\\",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "UTHR",
+  "name": "UNITED THERAPEUTICS Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "V",
+  "name": "VISA INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VEEV",
+  "name": "VEEVA SYSTEMS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VICI",
+  "name": "VICI PROPERTIES INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VLO",
+  "name": "VALERO ENERGY CORP/TX",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VLTO",
+  "name": "Veralto Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VMC",
+  "name": "Vulcan Materials CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VMRK",
+  "name": "VIVMARK RESIDENTIAL",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VRSK",
+  "name": "Verisk Analytics, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VRSN",
+  "name": "VERISIGN INC/CA",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "VRT",
+  "name": "Vertiv Holdings Co",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "VRTX",
+  "name": "VERTEX PHARMACEUTICALS INC / MA",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "VST",
+  "name": "Vistra Corp.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "VTR",
+  "name": "Ventas, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "VTRS",
+  "name": "Viatris Inc",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ },
+ {
+  "ticker": "VZ",
+  "name": "VERIZON COMMUNICATIONS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "telecom",
+  "cet1": false
+ },
+ {
+  "ticker": "WAB",
+  "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "WAL",
+  "name": "WESTERN ALLIANCE BANCORPORATION",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WAT",
+  "name": "WATERS CORP /DE/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WDAY",
+  "name": "Workday, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "WDC",
+  "name": "WESTERN DIGITAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "WEC",
+  "name": "WEC ENERGY GROUP, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "WELL",
+  "name": "WELLTOWER INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WERN",
+  "name": "WERNER ENTERPRISES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "WFC",
+  "name": "WELLS FARGO & COMPANY/MN",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WM",
+  "name": "WASTE MANAGEMENT INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WMB",
+  "name": "WILLIAMS COMPANIES, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WMT",
+  "name": "Walmart Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "WOLF",
+  "name": "WOLFSPEED, INC.",
+  "fetched": "2026-12-12",
+  "latest": "FY2025",
+  "type": "mfr",
+  "ind": "semi",
+  "cet1": false
+ },
+ {
+  "ticker": "WRB",
+  "name": "BERKLEY W R CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "pc",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WSM",
+  "name": "WILLIAMS SONOMA INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Nov 2026",
+  "type": "z2",
+  "ind": "retail",
+  "cet1": false
+ },
+ {
+  "ticker": "WST",
+  "name": "WEST PHARMACEUTICAL SERVICES INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WTFC",
+  "name": "WINTRUST FINANCIAL CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "WTW",
+  "name": "WILLIS TOWERS WATSON PLC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "fin",
+  "ind": "inbroker",
+  "cet1": false
+ },
+ {
+  "ticker": "WWD",
+  "name": "Woodward, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "FY2026",
+  "type": "mfr",
+  "ind": "aero",
+  "cet1": false
+ },
+ {
+  "ticker": "WY",
+  "name": "WEYERHAEUSER CO",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "reit",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "WYNN",
+  "name": "WYNN RESORTS LTD",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "hotel",
+  "cet1": false
+ },
+ {
+  "ticker": "XEL",
+  "name": "XCEL ENERGY INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "other",
+  "ind": "util",
+  "cet1": false
+ },
+ {
+  "ticker": "XOM",
+  "name": "ExxonMobil Holdings Corp",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "oilgas",
+  "cet1": false
+ },
+ {
+  "ticker": "XPO",
+  "name": "XPO, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "freight",
+  "cet1": false
+ },
+ {
+  "ticker": "XYL",
+  "name": "Xylem Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "machinery",
+  "cet1": false
+ },
+ {
+  "ticker": "XYZ",
+  "name": "Block, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "YUM",
+  "name": "YUM BRANDS INC",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "z2",
+  "ind": "restaurant",
+  "cet1": false
+ },
+ {
+  "ticker": "ZBH",
+  "name": "ZIMMER BIOMET HOLDINGS, INC.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": null,
+  "cet1": false
+ },
+ {
+  "ticker": "ZBRA",
+  "name": "ZEBRA TECHNOLOGIES CORP",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "mfr",
+  "ind": "hw",
+  "cet1": false
+ },
+ {
+  "ticker": "ZION",
+  "name": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "bank",
+  "ind": null,
+  "cet1": true
+ },
+ {
+  "ticker": "ZS",
+  "name": "Zscaler, Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Oct 2026",
+  "type": "z2",
+  "ind": "soft",
+  "cet1": false
+ },
+ {
+  "ticker": "ZTS",
+  "name": "Zoetis Inc.",
+  "fetched": "2026-12-12",
+  "latest": "TTM Sep 2026",
+  "type": "mfr",
+  "ind": "pharma",
+  "cet1": false
+ }
+]

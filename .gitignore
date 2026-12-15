@@ -1,0 +1,13 @@
+# SEC downloads (about 3 GB); kept between runs in the GitHub Actions cache, not in the project
+pipeline/raw
+pipeline/out_prev/
+pipeline/supp_last.log
+pipeline/ext_last.log
+pipeline/qa_*.log
+pipeline/qa_outliers_info.txt
+pipeline/refresh.log
+pipeline/sp/dl/sp500_dl.html
+build/
+site.new/
+site.old/
+__pycache__/

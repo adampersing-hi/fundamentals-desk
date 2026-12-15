@@ -1,0 +1,120 @@
+# Monthly refresh of Fundamentals Desk (fd.hudsoninferences.com), with no AI involved.
+# On the last day of each month: download the SEC data, rebuild every company, run every check, and publish only if
+# the report says "Nothing needs a look". If anything needs a look, the site keeps the last good version, the report is
+# saved in reports/, and this run is marked failed so GitHub emails the owner.
+# To release a held refresh after review (edit pipeline/qa/checked.txt, or fix the code): Actions tab ->
+# "Monthly refresh" -> Run workflow -> mode "recheck". "full" runs a complete refresh now.
+name: Monthly refresh
+
+on:
+  schedule:
+    # 22:17 UTC on the 28th to 31st (5:17 pm New York in winter, 6:17 pm in summer); the first step lets it run only
+    # on the last day of the month
+    - cron: "17 22 28-31 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = download from the SEC and refresh; recheck = re-run every check on the last download"
+        type: choice
+        options: [full, recheck]
+        default: full
+
+permissions:
+  contents: write   # save reports, the published site and the comparison base back to the project
+  pages: write      # publish the site
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    outputs:
+      published: ${{ steps.run.outputs.published }}
+    env:
+      # set under Settings -> Secrets and variables -> Actions -> Variables, e.g. "Fundamentals Desk sec@hudsoninferences.com"
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+    steps:
+      - name: Last day of the month?
+        id: day
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/New_York date -d tomorrow +%d)" != "01" ]; then
+            echo "Not the last day of the month; nothing to do."; echo "go=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v6
+        if: steps.day.outputs.go == 'yes'
+
+      - uses: actions/setup-python@v6
+        if: steps.day.outputs.go == 'yes'
+        with:
+          python-version: "3.12"
+
+      - name: Install the browser checks' tools
+        if: steps.day.outputs.go == 'yes'
+        run: |
+          pip install playwright beautifulsoup4
+          python -m playwright install --with-deps chromium
+
+      # the SEC downloads (about 3 GB) are kept between runs here, so a recheck can reuse them and the backup source
+      # doesn't download the same filings again every month
+      - name: Restore the last SEC download
+        if: steps.day.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: pipeline/raw
+          key: sec-raw-${{ github.run_id }}
+          restore-keys: sec-raw-
+
+      - name: Refresh, check and publish if clean
+        id: run
+        if: steps.day.outputs.go == 'yes'
+        run: |
+          test -n "$SEC_USER_AGENT" || { echo "Set the SEC_USER_AGENT variable first (see the comment in this file)"; exit 1; }
+          bash .github/scripts/run_refresh.sh "${{ inputs.mode || 'full' }}"
+
+      - name: Keep the SEC download for next time
+        if: always() && steps.day.outputs.go == 'yes' && inputs.mode != 'recheck'
+        uses: actions/cache/save@v4
+        with:
+          path: pipeline/raw
+          key: sec-raw-${{ github.run_id }}
+
+      # every run saves its report (this also keeps the monthly schedule active: GitHub switches off schedules in
+      # projects with no activity for 60 days)
+      - name: Save the report (and, if published, the site)
+        if: always() && steps.day.outputs.go == 'yes'
+        run: |
+          git config user.name "fundamentals-desk-refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A reports pipeline site
+          git commit -m "Refresh $(date +%F): published=${{ steps.run.outputs.published || 'no' }}" || echo "nothing to save"
+          git push
+
+      - name: Package the site
+        if: steps.run.outputs.published == 'yes'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Held - tell the owner
+        if: steps.day.outputs.go == 'yes' && steps.run.outputs.published != 'yes'
+        run: |
+          echo "::error::Refresh held: the report has items that need a look. The live site still shows the last good version. See reports/latest.md."
+          exit 1
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.published == 'yes'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,462 @@
+{
+ "RIVN": [
+  "Consumer Discretionary",
+  "Automobile Manufacturers"
+ ],
+ "CTVA": [
+  "Materials",
+  "Fertilizers & Agricultural Chemicals"
+ ],
+ "ENPH": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "ACGL": [
+  "Financials",
+  "Property & Casualty Insurance"
+ ],
+ "ALLY": [
+  "Financials",
+  "Consumer Finance"
+ ],
+ "TTD": [
+  "Communication Services",
+  "Advertising"
+ ],
+ "CZR": [
+  "Consumer Discretionary",
+  "Casinos & Gaming"
+ ],
+ "TOL": [
+  "Consumer Discretionary",
+  "Homebuilding"
+ ],
+ "BLDR": [
+  "Industrials",
+  "Building Products"
+ ],
+ "MOH": [
+  "Health Care",
+  "Managed Health Care"
+ ],
+ "AES": [
+  "Utilities",
+  "Independent Power Producers & Energy Traders"
+ ],
+ "EMN": [
+  "Materials",
+  "Diversified Chemicals"
+ ],
+ "CE": [
+  "Materials",
+  "Specialty Chemicals"
+ ],
+ "RPM": [
+  "Materials",
+  "Specialty Chemicals"
+ ],
+ "MTCH": [
+  "Communication Services",
+  "Interactive Media & Services"
+ ],
+ "SNOW": [
+  "Information Technology",
+  "Internet Services & Infrastructure"
+ ],
+ "MDB": [
+  "Information Technology",
+  "Internet Services & Infrastructure"
+ ],
+ "HUBS": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "TEAM": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "ZS": [
+  "Information Technology",
+  "Systems Software"
+ ],
+ "NET": [
+  "Information Technology",
+  "Internet Services & Infrastructure"
+ ],
+ "DOCU": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "GTLB": [
+  "Information Technology",
+  "Systems Software"
+ ],
+ "MANH": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "ONTO": [
+  "Information Technology",
+  "Semiconductor Materials & Equipment"
+ ],
+ "ENTG": [
+  "Information Technology",
+  "Semiconductor Materials & Equipment"
+ ],
+ "MKSI": [
+  "Information Technology",
+  "Semiconductor Materials & Equipment"
+ ],
+ "LSCC": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "RMBS": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "CRUS": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "BMRN": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "NBIX": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "EXEL": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "UTHR": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "JAZZ": [
+  "Health Care",
+  "Pharmaceuticals"
+ ],
+ "OSCR": [
+  "Health Care",
+  "Managed Health Care"
+ ],
+ "ALHC": [
+  "Health Care",
+  "Managed Health Care"
+ ],
+ "CW": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "WWD": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "BWXT": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "HXL": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "KTOS": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "ALK": [
+  "Industrials",
+  "Passenger Airlines"
+ ],
+ "JBLU": [
+  "Industrials",
+  "Passenger Airlines"
+ ],
+ "SKYW": [
+  "Industrials",
+  "Passenger Airlines"
+ ],
+ "KNX": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "SAIA": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "XPO": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "LSTR": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "GXO": [
+  "Industrials",
+  "Air Freight & Logistics"
+ ],
+ "AR": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "RRC": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "OVV": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "CHRD": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "PR": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "MTDR": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "LUMN": [
+  "Communication Services",
+  "Integrated Telecommunication Services"
+ ],
+ "OGE": [
+  "Utilities",
+  "Electric Utilities"
+ ],
+ "IDA": [
+  "Utilities",
+  "Electric Utilities"
+ ],
+ "POR": [
+  "Utilities",
+  "Electric Utilities"
+ ],
+ "SWX": [
+  "Utilities",
+  "Gas Utilities"
+ ],
+ "WAL": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "EWBC": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "CFR": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "WTFC": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "CRWV": [
+  "Information Technology",
+  "Internet Services & Infrastructure"
+ ],
+ "PATH": [
+  "Information Technology",
+  "Systems Software"
+ ],
+ "ESTC": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "PCOR": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "BILL": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "IOT": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "DT": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "S": [
+  "Information Technology",
+  "Systems Software"
+ ],
+ "AFRM": [
+  "Financials",
+  "Transaction & Payment Processing Services"
+ ],
+ "WOLF": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "SLAB": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "MTSI": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "AMKR": [
+  "Information Technology",
+  "Semiconductor Materials & Equipment"
+ ],
+ "ALNY": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "SRPT": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "ALKS": [
+  "Health Care",
+  "Pharmaceuticals"
+ ],
+ "ELAN": [
+  "Health Care",
+  "Pharmaceuticals"
+ ],
+ "PCVX": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "ROIV": [
+  "Health Care",
+  "Biotechnology"
+ ],
+ "RKLB": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "MRCY": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "AVAV": [
+  "Industrials",
+  "Aerospace & Defense"
+ ],
+ "ALGT": [
+  "Industrials",
+  "Passenger Airlines"
+ ],
+ "ULCC": [
+  "Industrials",
+  "Passenger Airlines"
+ ],
+ "ARCB": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "R": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "WERN": [
+  "Industrials",
+  "Cargo Ground Transportation"
+ ],
+ "CNX": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "SM": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "MUR": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "CRGY": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "NOG": [
+  "Energy",
+  "Oil & Gas Exploration & Production"
+ ],
+ "NJR": [
+  "Utilities",
+  "Gas Utilities"
+ ],
+ "OTTR": [
+  "Utilities",
+  "Electric Utilities"
+ ],
+ "CLOV": [
+  "Health Care",
+  "Managed Health Care"
+ ],
+ "FHN": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "ZION": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "BOKF": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "ONB": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "SSB": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "COLB": [
+  "Financials",
+  "Regional Banks"
+ ],
+ "CUBE": [
+  "Real Estate",
+  "Self-Storage REITs"
+ ],
+ "REXR": [
+  "Real Estate",
+  "Industrial REITs"
+ ],
+ "EGP": [
+  "Real Estate",
+  "Industrial REITs"
+ ],
+ "NNN": [
+  "Real Estate",
+  "Retail REITs"
+ ],
+ "APPF": [
+  "Information Technology",
+  "Application Software"
+ ],
+ "QLYS": [
+  "Information Technology",
+  "Systems Software"
+ ],
+ "CVLT": [
+  "Information Technology",
+  "Systems Software"
+ ],
+ "POWI": [
+  "Information Technology",
+  "Semiconductors"
+ ],
+ "SYNA": [
+  "Information Technology",
+  "Semiconductors"
+ ]
+}

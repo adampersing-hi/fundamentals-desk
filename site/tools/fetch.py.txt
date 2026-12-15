@@ -1,0 +1,27 @@
+import json, sys, time, subprocess, os, datetime as dt
+# Downloads each company's SEC data into raw/: companyfacts (CIK*.json), submissions (sub*.json), and any older
+# submissions pages (raw/subfiles) that cover the last 3 years, which the late-filing check reads.
+# the SEC asks automated tools to name themselves and give a contact address; set SEC_USER_AGENT to "Name contact@domain"
+UA = __import__("os").environ.get("SEC_USER_AGENT") or "StatementToolkit personal research admin@statementtoolkit.example"
+bad = []
+
+def get(url, out):
+    r = subprocess.run(["curl", "-sS", "-m", "90", "-H", f"User-Agent: {UA}", "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
+    time.sleep(0.15)
+    if r.stdout != "200": bad.append((url, r.stdout))
+    return r.stdout == "200"
+
+os.makedirs("raw/subfiles", exist_ok=True)
+# raw/tickers.json (the SEC ticker list) is downloaded by sp/update_tickers.py, the first refresh step
+m = {r["ticker"]: str(r["cik_str"]).zfill(10) for r in json.load(open("raw/tickers.json")).values()}
+cutoff = (dt.date.today() - dt.timedelta(days=3 * 365 + 30)).isoformat()
+for t in sys.argv[1:]:
+    c = m.get(t) or m.get(t.replace(".", "-"))  # the SEC writes class shares with a dash (BRK-B)
+    if not c: bad.append((t, "ticker not in SEC list")); continue
+    get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{c}.json", f"raw/CIK{c}.json")
+    if get(f"https://data.sec.gov/submissions/CIK{c}.json", f"raw/sub{c}.json"):
+        for fx in json.load(open(f"raw/sub{c}.json")).get("filings", {}).get("files", []):
+            if fx.get("filingTo", "") >= cutoff:
+                get("https://data.sec.gov/submissions/" + fx["name"], "raw/subfiles/" + fx["name"])
+json.dump(bad, open("out/fetch_bad.json", "w"), indent=1)  # read by report.py
+print("done", len(sys.argv) - 1, "bad:", bad)
