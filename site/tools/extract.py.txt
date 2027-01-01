@@ -391,6 +391,20 @@ def build(ticker, cik, sub):
                                     fit = [h for h in hits if abs(h[0][0] - cost - want) <= 0.002 * h[0][0]]
                                     if fit:
                                         pick = fit[0]; break
+                        sga_ = fv("SellingGeneralAndAdministrativeExpense")
+                        if pick is None and len(vals) > 1 and op_ is not None and cg_ and sga_:
+                            # no gross profit or total-costs line: revenue − cost of sales − overhead (− depreciation, when
+                            # it's a separate line) should land just above operating income, with a small remainder for
+                            # other operating items. Used only when the company tags its overhead (without it the costs are
+                            # incomplete and a wrong figure can fit, as at Targa Resources) and exactly one figure fits
+                            # within −1% to +2.5% of revenue (Republic Services tags $16.6B of revenue, a 0.8% remainder,
+                            # and a $19.0B "Revenues" that is gross of intercompany sales, a 13.5% remainder)
+                            oh_ = sga_ + (fv("ResearchAndDevelopmentExpense") or 0)
+                            da_ = fv("DepreciationDepletionAndAmortization") or fv("DepreciationAndAmortization") or fv("DepreciationAmortizationAndAccretionNet")
+                            for cost in ([cg_ + oh_ + da_, cg_ + oh_] if da_ else [cg_ + oh_]):
+                                fit = [h for h in hits if -0.01 * h[0][0] <= h[0][0] - cost - op_ <= 0.025 * h[0][0]]
+                                if len({h[0][0] for h in fit}) == 1:
+                                    pick = fit[0]; break
                         if pick is None:
                             big = max(hits, key=lambda h: h[0][0])
                             # outside financials: regulator-ordered adjustments (Con Edison, NextEra) or hedging losses (Devon)

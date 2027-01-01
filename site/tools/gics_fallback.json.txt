@@ -458,5 +458,13 @@
  "SYNA": [
   "Information Technology",
   "Semiconductors"
+ ],
+ "ARE": [
+  "Real Estate",
+  "Office REITs"
+ ],
+ "MOS": [
+  "Materials",
+  "Fertilizers & Agricultural Chemicals"
  ]
 }
