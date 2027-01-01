@@ -233,3 +233,8 @@ AES | not-listed | Taken private by a GIP (BlackRock) and EQT-led consortium in 
 
 # 10-K check: reader wording (reviewed Dec 15, 2026)
 EFX | 10-K epsDiluted | The statement reader picked Equifax's diluted share-count line; the tool's $5.32 is the filed diluted EPS
+
+# Reviewed Jan 1, 2027 (Dec 31 refresh)
+MU | eps | Micron's filed figures: FY2026 diluted EPS $74.33 and Q1 FY2027 $41.19 give a trailing-twelve-month EPS of $110.92 (memory price boom; quarters rise smoothly)
+MU | rev-growth | Micron's filed figures: trailing-twelve-month revenue $183B against $42B a year earlier
+LNG | roe | Cheniere's 2023 profit of $9.9B turned equity from -$3.0B to +$5.1B, so average equity was only $1.0B

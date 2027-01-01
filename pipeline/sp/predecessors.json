@@ -1,5 +1,12 @@
 {
-  "_note": "Companies that moved to a new SEC registration (e.g. a holding-company reorganization): the old registration's history is also downloaded (fetch.py) and merged in (extract.py). Ticker -> list of old CIKs.",
-  "XOM": ["0000034088"],
-  "BLK": ["0001364742"]
+  "_note": "Companies that moved to a new SEC registration (e.g. a holding-company reorganization): the old registration's history is also downloaded (fetch.py) and merged in (extract.py). Ticker -> list of old CIKs. Also used when the new registration hasn't filed a 10-K yet (Sysco's new holding company, Dec 2026): the old one's filings carry the company until it does.",
+  "XOM": [
+    "0000034088"
+  ],
+  "BLK": [
+    "0001364742"
+  ],
+  "SYY": [
+    "0000096021"
+  ]
 }
